@@ -45,7 +45,7 @@ ________________________________________________________________________________
 ### 1. Clonar o repositório
 
 ```bash
-git clone [URL-DO-REPOSITORIO]
+git clone https://github.com/henriquek-btdg/n8n-random-node
 cd onfly-n8n-test
 ```
 
